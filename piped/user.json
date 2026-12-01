@@ -1,7 +1,7 @@
 {
   "endpoint": "user/:name",
   "sample_path": "/user/YouTube",
-  "checked_at": "2026-11-10T12:02:46.488Z",
+  "checked_at": "2026-12-01T03:44:12.666Z",
   "cache_ttl_seconds": 600,
   "total": 131,
   "working_count": 3,
@@ -14,7 +14,8 @@
   "failed_instances": [
     {
       "instance": "https://pipedapi.kavin.rocks",
-      "status": 526
+      "status": null,
+      "error": "timeout"
     },
     {
       "instance": "https://pipedapi-libre.kavin.rocks",
@@ -113,8 +114,7 @@
     },
     {
       "instance": "https://pipedapi.adminforge.de",
-      "status": null,
-      "error": "fetch failed"
+      "status": 404
     },
     {
       "instance": "https://pipedapi.garudalinux.org",
@@ -157,11 +157,11 @@
     },
     {
       "instance": "https://pipedapi.wireway.ch",
-      "status": 418
+      "status": 404
     },
     {
       "instance": "https://piped.wireway.ch",
-      "status": 401
+      "status": 404
     },
     {
       "instance": "https://pipedapi.leptons.xyz",
@@ -213,8 +213,7 @@
     },
     {
       "instance": "https://pipedapi.rivo.lol",
-      "status": null,
-      "error": "fetch failed"
+      "status": 200
     },
     {
       "instance": "https://pipedapi.koios.fyi",
@@ -312,8 +311,7 @@
     },
     {
       "instance": "https://pipedapi.aeong.one",
-      "status": null,
-      "error": "fetch failed"
+      "status": 200
     },
     {
       "instance": "https://pipedapi.frenschan.org",
@@ -322,7 +320,8 @@
     },
     {
       "instance": "https://piped.projectsegfau.lt",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.in.ni4.jp",
@@ -356,16 +355,16 @@
     },
     {
       "instance": "https://piped-api.lunar.icu",
-      "status": 502
-    },
-    {
-      "instance": "https://ytapi.dc09.ru",
       "status": null,
       "error": "fetch failed"
     },
     {
+      "instance": "https://ytapi.dc09.ru",
+      "status": 404
+    },
+    {
       "instance": "https://yapi.vyper.me",
-      "status": 429
+      "status": 200
     },
     {
       "instance": "https://api.looleh.xyz",
@@ -634,9 +633,9 @@
     }
   ],
   "cloudflare_instances": [
-    "https://pipedapi.kavin.rocks",
     "https://pipedapi.moomoo.me",
     "https://pipedapi.leptons.xyz",
+    "https://ytapi.dc09.ru",
     "https://pipedapi.nogafam.fr"
   ]
 }
