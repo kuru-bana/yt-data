@@ -1,7 +1,7 @@
 {
   "endpoint": "config",
   "sample_path": "/config",
-  "checked_at": "2026-12-01T18:47:00.172Z",
+  "checked_at": "2026-12-01T19:02:00.171Z",
   "cache_ttl_seconds": 600,
   "total": 131,
   "working_count": 3,
@@ -14,8 +14,7 @@
   "failed_instances": [
     {
       "instance": "https://pipedapi.kavin.rocks",
-      "status": null,
-      "error": "timeout"
+      "status": 502
     },
     {
       "instance": "https://pipedapi-libre.kavin.rocks",
@@ -213,7 +212,8 @@
     },
     {
       "instance": "https://pipedapi.rivo.lol",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.koios.fyi",
@@ -321,7 +321,8 @@
     },
     {
       "instance": "https://piped.projectsegfau.lt",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.in.ni4.jp",
@@ -633,6 +634,7 @@
     }
   ],
   "cloudflare_instances": [
+    "https://pipedapi.kavin.rocks",
     "https://pipedapi.moomoo.me",
     "https://pipedapi.leptons.xyz",
     "https://ytapi.dc09.ru",
