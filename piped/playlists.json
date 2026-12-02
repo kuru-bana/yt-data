@@ -1,13 +1,14 @@
 {
   "endpoint": "playlists/:id",
   "sample_path": "/playlists/PLBCF2DAC6FFB574DE",
-  "checked_at": "2026-12-02T10:01:44.968Z",
+  "checked_at": "2026-12-02T10:16:44.779Z",
   "cache_ttl_seconds": 600,
   "total": 131,
-  "working_count": 2,
-  "failed_count": 129,
+  "working_count": 3,
+  "failed_count": 128,
   "working_instances": [
     "https://pipedapi.ducks.party",
+    "https://api.piped.private.coffee",
     "https://pipedapi.winscloud.net"
   ],
   "failed_instances": [
@@ -28,8 +29,7 @@
     },
     {
       "instance": "https://pipedapi.moomoo.me",
-      "status": null,
-      "error": "fetch failed"
+      "status": 502
     },
     {
       "instance": "https://pipedapi.syncpundit.io",
@@ -114,7 +114,8 @@
     },
     {
       "instance": "https://pipedapi.adminforge.de",
-      "status": 410
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.garudalinux.org",
@@ -472,11 +473,6 @@
       "error": "fetch failed"
     },
     {
-      "instance": "https://api.piped.private.coffee",
-      "status": null,
-      "error": "fetch failed"
-    },
-    {
       "instance": "https://schaunapi.ehwurscht.at",
       "status": 404
     },
@@ -639,6 +635,7 @@
     }
   ],
   "cloudflare_instances": [
+    "https://pipedapi.moomoo.me",
     "https://pipedapi.leptons.xyz",
     "https://ytapi.dc09.ru",
     "https://pipedapi.nogafam.fr"
