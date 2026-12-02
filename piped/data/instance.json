@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T05:18:04.174Z",
+  "checked_at": "2026-12-02T09:03:04.270Z",
   "total_instances": 131,
   "total_endpoints": 12,
   "instances": [
@@ -32,15 +32,14 @@
     {
       "instance": "https://api.piped.private.coffee",
       "total_endpoints": 12,
-      "working_count": 11,
-      "failed_count": 1,
-      "availability": 92,
+      "working_count": 10,
+      "failed_count": 2,
+      "availability": 83,
       "working_endpoints": [
         "streams",
         "comments",
         "search",
         "suggestions",
-        "trending",
         "channel",
         "playlists",
         "config",
@@ -49,6 +48,11 @@
         "user"
       ],
       "failed_endpoints": [
+        {
+          "endpoint": "trending",
+          "status": null,
+          "error": "fetch failed"
+        },
         {
           "endpoint": "dearrow",
           "status": 400
@@ -1507,7 +1511,8 @@
         },
         {
           "endpoint": "config",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "sponsors",
@@ -1523,7 +1528,8 @@
         },
         {
           "endpoint": "c",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "user",
@@ -4540,7 +4546,8 @@
         },
         {
           "endpoint": "config",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "sponsors",
@@ -4556,7 +4563,8 @@
         },
         {
           "endpoint": "c",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "user",
@@ -6243,7 +6251,8 @@
       "failed_endpoints": [
         {
           "endpoint": "streams",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "comments",
@@ -6287,8 +6296,7 @@
         },
         {
           "endpoint": "dearrow",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         }
       ]
     },
