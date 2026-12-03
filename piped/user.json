@@ -1,19 +1,21 @@
 {
   "endpoint": "user/:name",
   "sample_path": "/user/YouTube",
-  "checked_at": "2026-12-03T21:02:45.771Z",
+  "checked_at": "2026-12-03T21:17:45.965Z",
   "cache_ttl_seconds": 600,
   "total": 131,
-  "working_count": 2,
-  "failed_count": 129,
+  "working_count": 3,
+  "failed_count": 128,
   "working_instances": [
     "https://pipedapi.ducks.party",
+    "https://api.piped.private.coffee",
     "https://pipedapi.winscloud.net"
   ],
   "failed_instances": [
     {
       "instance": "https://pipedapi.kavin.rocks",
-      "status": 502
+      "status": null,
+      "error": "timeout"
     },
     {
       "instance": "https://pipedapi-libre.kavin.rocks",
@@ -211,7 +213,8 @@
     },
     {
       "instance": "https://pipedapi.rivo.lol",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.koios.fyi",
@@ -309,7 +312,8 @@
     },
     {
       "instance": "https://pipedapi.aeong.one",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://pipedapi.frenschan.org",
@@ -361,7 +365,7 @@
     },
     {
       "instance": "https://yapi.vyper.me",
-      "status": 200
+      "status": 429
     },
     {
       "instance": "https://api.looleh.xyz",
@@ -464,11 +468,6 @@
     },
     {
       "instance": "https://pipedapi.phoenixthrush.com",
-      "status": null,
-      "error": "fetch failed"
-    },
-    {
-      "instance": "https://api.piped.private.coffee",
       "status": null,
       "error": "fetch failed"
     },
@@ -635,7 +634,6 @@
     }
   ],
   "cloudflare_instances": [
-    "https://pipedapi.kavin.rocks",
     "https://pipedapi.moomoo.me",
     "https://pipedapi.leptons.xyz",
     "https://ytapi.dc09.ru",
