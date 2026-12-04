@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-04T04:21:50.157Z",
+  "checked_at": "2026-12-04T04:37:03.974Z",
   "endpoints": {
     "video": {
       "endpoint": "videos/:id",
       "sample_path": "/api/v1/videos/dQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:15:12.005Z",
+      "checked_at": "2026-12-04T04:30:12.362Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 2,
@@ -404,7 +404,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -497,7 +498,6 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br",
         "https://inv.kamuridesu.com"
       ]
@@ -505,11 +505,11 @@
     "comments": {
       "endpoint": "comments/:id",
       "sample_path": "/api/v1/comments/dQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:15:27.063Z",
+      "checked_at": "2026-12-04T04:30:27.559Z",
       "cache_ttl_seconds": 600,
       "total": 104,
-      "working_count": 15,
-      "failed_count": 89,
+      "working_count": 14,
+      "failed_count": 90,
       "working_instances": [
         "https://iv.catgirl.cloud",
         "https://inv.nadeko.net",
@@ -522,7 +522,6 @@
         "https://inv7.nadeko.net",
         "https://inv8.nadeko.net",
         "https://inv9.nadeko.net",
-        "https://inv.zzls.xyz",
         "https://invidious.ducks.party",
         "https://invidious.ritoge.com",
         "https://inv.kamuridesu.com"
@@ -622,6 +621,11 @@
           "status": 200
         },
         {
+          "instance": "https://inv.zzls.xyz",
+          "status": null,
+          "error": "fetch failed"
+        },
+        {
           "instance": "https://inv.in.projectsegfau.lt",
           "status": 200
         },
@@ -636,8 +640,7 @@
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
@@ -661,8 +664,7 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://invidious.adminforge.de",
@@ -958,7 +960,7 @@
     "captions": {
       "endpoint": "captions/:id",
       "sample_path": "/api/v1/captions/dQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:15:42.260Z",
+      "checked_at": "2026-12-04T04:30:42.858Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 2,
@@ -1049,19 +1051,23 @@
         },
         {
           "instance": "https://inv6.nadeko.net",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv7.nadeko.net",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv8.nadeko.net",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv9.nadeko.net",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.vern.cc",
@@ -1102,7 +1108,8 @@
         },
         {
           "instance": "https://inv.zzls.xyz",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.in.projectsegfau.lt",
@@ -1115,7 +1122,8 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
@@ -1143,8 +1151,7 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://invidious.adminforge.de",
@@ -1153,13 +1160,11 @@
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": null,
-          "error": "fetch failed"
+          "status": 403
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": null,
-          "error": "fetch failed"
+          "status": 502
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -1441,12 +1446,8 @@
         "https://inv3.nadeko.net",
         "https://inv4.nadeko.net",
         "https://inv5.nadeko.net",
-        "https://inv6.nadeko.net",
-        "https://inv7.nadeko.net",
-        "https://inv8.nadeko.net",
-        "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
-        "https://inv.zzls.xyz",
+        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.io.lol",
         "https://invidious.site",
@@ -1460,7 +1461,7 @@
     "annotations": {
       "endpoint": "annotations/:id",
       "sample_path": "/api/v1/annotations/dQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:15:57.266Z",
+      "checked_at": "2026-12-04T04:30:56.650Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 0,
@@ -1473,8 +1474,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -1533,8 +1533,7 @@
         },
         {
           "instance": "https://inv1.nadeko.net",
-          "status": null,
-          "error": "fetch failed"
+          "status": 503
         },
         {
           "instance": "https://inv2.nadeko.net",
@@ -1620,11 +1619,13 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
@@ -1648,19 +1649,23 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -1691,7 +1696,8 @@
         },
         {
           "instance": "https://invidious.slipfox.xyz",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.privacydev.net",
@@ -1940,7 +1946,6 @@
       "cloudflare_instances": [
         "https://iv.duti.dev",
         "https://inv.riverside.rocks",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -1955,7 +1960,7 @@
     "transcripts": {
       "endpoint": "transcripts/:id",
       "sample_path": "/api/v1/transcripts/dQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:16:12.274Z",
+      "checked_at": "2026-12-04T04:31:10.551Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 2,
@@ -1971,8 +1976,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -2068,8 +2072,7 @@
         },
         {
           "instance": "https://inv.odyssey346.dev",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.perditum.com",
@@ -2150,11 +2153,13 @@
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -2185,7 +2190,8 @@
         },
         {
           "instance": "https://invidious.slipfox.xyz",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.privacydev.net",
@@ -2441,7 +2447,6 @@
         "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
         "https://inv.zzls.xyz",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -2456,7 +2461,7 @@
     "search": {
       "endpoint": "search",
       "sample_path": "/api/v1/search?q=test",
-      "checked_at": "2026-12-04T04:16:27.278Z",
+      "checked_at": "2026-12-04T04:31:25.872Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -2856,7 +2861,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -2944,14 +2950,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "search/suggestions": {
       "endpoint": "search/suggestions",
       "sample_path": "/api/v1/search/suggestions?q=test",
-      "checked_at": "2026-12-04T04:16:42.281Z",
+      "checked_at": "2026-12-04T04:31:41.358Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -3140,11 +3145,13 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
@@ -3351,7 +3358,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -3440,14 +3448,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "search/filters": {
       "endpoint": "search/filters",
       "sample_path": "/api/v1/search/filters",
-      "checked_at": "2026-12-04T04:16:56.446Z",
+      "checked_at": "2026-12-04T04:31:57.262Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 0,
@@ -3460,7 +3467,8 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": 502
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://iv.melmac.space",
@@ -3634,19 +3642,23 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -3849,7 +3861,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -3938,7 +3951,6 @@
         "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
         "https://inv.zzls.xyz",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -3946,7 +3958,6 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br",
         "https://inv.kamuridesu.com"
       ]
@@ -3954,7 +3965,7 @@
     "channel": {
       "endpoint": "channels/:id",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "checked_at": "2026-12-04T04:17:11.450Z",
+      "checked_at": "2026-12-04T04:32:12.661Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -4147,15 +4158,18 @@
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -4354,7 +4368,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -4385,8 +4400,7 @@
         },
         {
           "instance": "https://invidious.protokolla.fi",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://yt.artemislena.eu",
@@ -4436,7 +4450,6 @@
         "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
         "https://inv.zzls.xyz",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -4444,14 +4457,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/videos": {
       "endpoint": "channels/:id/videos",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/videos",
-      "checked_at": "2026-12-04T04:17:26.454Z",
+      "checked_at": "2026-12-04T04:32:28.065Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -4612,13 +4624,11 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
@@ -4853,7 +4863,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -4942,14 +4953,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/shorts": {
       "endpoint": "channels/:id/shorts",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/shorts",
-      "checked_at": "2026-12-04T04:17:40.153Z",
+      "checked_at": "2026-12-04T04:32:43.561Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -4967,7 +4977,8 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": 502
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://iv.melmac.space",
@@ -5348,7 +5359,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -5437,14 +5449,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/streams": {
       "endpoint": "channels/:id/streams",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/streams",
-      "checked_at": "2026-12-04T04:17:53.756Z",
+      "checked_at": "2026-12-04T04:32:58.862Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -5640,11 +5651,13 @@
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -5843,7 +5856,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -5924,7 +5938,6 @@
         "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
         "https://inv.zzls.xyz",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -5932,14 +5945,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/playlists": {
       "endpoint": "channels/:id/playlists",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/playlists",
-      "checked_at": "2026-12-04T04:18:08.759Z",
+      "checked_at": "2026-12-04T04:33:14.262Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -6339,7 +6351,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -6370,7 +6383,8 @@
         },
         {
           "instance": "https://invidious.protokolla.fi",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://yt.artemislena.eu",
@@ -6428,14 +6442,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/search": {
       "endpoint": "channels/:id/search",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/search?q=test",
-      "checked_at": "2026-12-04T04:18:23.764Z",
+      "checked_at": "2026-12-04T04:33:29.566Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -6453,8 +6466,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -6835,7 +6847,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -6924,14 +6937,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/comments": {
       "endpoint": "channels/:id/comments",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/comments",
-      "checked_at": "2026-12-04T04:18:38.958Z",
+      "checked_at": "2026-12-04T04:33:44.960Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -6949,8 +6961,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -7132,7 +7143,8 @@
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -7332,7 +7344,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -7420,14 +7433,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "channel/latest": {
       "endpoint": "channels/:id/latest",
       "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/latest",
-      "checked_at": "2026-12-04T04:18:53.965Z",
+      "checked_at": "2026-12-04T04:34:00.265Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -7620,7 +7632,8 @@
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
@@ -7827,7 +7840,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -7916,14 +7930,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "playlist": {
       "endpoint": "playlists/:id",
       "sample_path": "/api/v1/playlists/PLBCF2DAC6FFB574DE",
-      "checked_at": "2026-12-04T04:19:07.546Z",
+      "checked_at": "2026-12-04T04:34:13.755Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 16,
@@ -8369,14 +8382,12 @@
     "mix": {
       "endpoint": "mixes/:rdid",
       "sample_path": "/api/v1/mixes/RDdQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:19:22.550Z",
+      "checked_at": "2026-12-04T04:34:28.758Z",
       "cache_ttl_seconds": 600,
       "total": 104,
-      "working_count": 1,
-      "failed_count": 103,
-      "working_instances": [
-        "https://invidious.ducks.party"
-      ],
+      "working_count": 0,
+      "failed_count": 104,
+      "working_instances": [],
       "failed_instances": [
         {
           "instance": "https://yewtu.be",
@@ -8567,11 +8578,13 @@
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": 403
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": 502
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -8769,6 +8782,10 @@
           "error": "fetch failed"
         },
         {
+          "instance": "https://invidious.ducks.party",
+          "status": 500
+        },
+        {
           "instance": "https://invidious.nerdvpn.de",
           "status": null,
           "error": "fetch failed"
@@ -8860,7 +8877,6 @@
         "https://inv9.nadeko.net",
         "https://inv.riverside.rocks",
         "https://inv.zzls.xyz",
-        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -8875,7 +8891,7 @@
     "clip": {
       "endpoint": "clips/:id",
       "sample_path": "/api/v1/clips/UgkxR4bMqXzqFmVz-oXBXxkbJV5DRf8HJGU1",
-      "checked_at": "2026-12-04T04:19:36.148Z",
+      "checked_at": "2026-12-04T04:34:43.761Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 1,
@@ -8890,7 +8906,8 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": 502
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://iv.melmac.space",
@@ -9379,7 +9396,7 @@
     "trending": {
       "endpoint": "trending",
       "sample_path": "/api/v1/trending",
-      "checked_at": "2026-12-04T04:19:51.153Z",
+      "checked_at": "2026-12-04T04:34:59.157Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -9779,7 +9796,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -9867,14 +9885,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "trending/music": {
       "endpoint": "trending/music",
       "sample_path": "/api/v1/trending?type=music",
-      "checked_at": "2026-12-04T04:20:06.156Z",
+      "checked_at": "2026-12-04T04:35:14.462Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -10274,7 +10291,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -10362,14 +10380,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "trending/gaming": {
       "endpoint": "trending/gaming",
       "sample_path": "/api/v1/trending?type=gaming",
-      "checked_at": "2026-12-04T04:20:21.160Z",
+      "checked_at": "2026-12-04T04:35:29.857Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -10387,8 +10404,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -10530,11 +10546,13 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
@@ -10769,7 +10787,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -10857,14 +10876,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "trending/news": {
       "endpoint": "trending/news",
       "sample_path": "/api/v1/trending?type=news",
-      "checked_at": "2026-12-04T04:20:36.163Z",
+      "checked_at": "2026-12-04T04:35:45.166Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -10882,8 +10900,7 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "instance": "https://iv.melmac.space",
@@ -11264,7 +11281,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -11352,14 +11370,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "trending/movies": {
       "endpoint": "trending/movies",
       "sample_path": "/api/v1/trending?type=movies",
-      "checked_at": "2026-12-04T04:20:49.848Z",
+      "checked_at": "2026-12-04T04:36:00.558Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 4,
@@ -11519,11 +11536,13 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
@@ -11547,11 +11566,13 @@
         },
         {
           "instance": "https://invidious.projectsegfau.lt",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.adminforge.de",
-          "status": 410
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "instance": "https://invidious.tiekoetter.com",
@@ -11758,7 +11779,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -11846,14 +11868,13 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br"
       ]
     },
     "popular": {
       "endpoint": "popular",
       "sample_path": "/api/v1/popular",
-      "checked_at": "2026-12-04T04:21:03.456Z",
+      "checked_at": "2026-12-04T04:36:15.960Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 15,
@@ -12219,7 +12240,8 @@
         },
         {
           "instance": "https://invidious.nerdvpn.de",
-          "status": 403
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://invidious.technicalvoid.dev",
@@ -12296,7 +12318,6 @@
         "https://invidious.domain.glass",
         "https://invidious.epicsite.xyz",
         "https://invidious.f5.si",
-        "https://invidious.nerdvpn.de",
         "https://invidious.schenkel.eti.br",
         "https://inv.kamuridesu.com"
       ]
@@ -12304,7 +12325,7 @@
     "hashtag": {
       "endpoint": "hashtag/:tag",
       "sample_path": "/api/v1/hashtag/music",
-      "checked_at": "2026-12-04T04:21:18.459Z",
+      "checked_at": "2026-12-04T04:36:30.964Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 15,
@@ -12755,7 +12776,7 @@
     "resolveurl": {
       "endpoint": "resolveurl",
       "sample_path": "/api/v1/resolveurl?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ",
-      "checked_at": "2026-12-04T04:21:32.149Z",
+      "checked_at": "2026-12-04T04:36:45.968Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 15,
@@ -12784,7 +12805,8 @@
         },
         {
           "instance": "https://vid.puffyan.us",
-          "status": 502
+          "status": null,
+          "error": "timeout"
         },
         {
           "instance": "https://iv.melmac.space",
@@ -12918,13 +12940,11 @@
         },
         {
           "instance": "https://invidious.tiekoetter.com",
-          "status": null,
-          "error": "fetch failed"
+          "status": 403
         },
         {
           "instance": "https://invidious.private.coffee",
-          "status": null,
-          "error": "fetch failed"
+          "status": 502
         },
         {
           "instance": "https://invidious.perennialte.ch",
@@ -13193,6 +13213,7 @@
       "cloudflare_instances": [
         "https://iv.duti.dev",
         "https://inv.riverside.rocks",
+        "https://invidious.tiekoetter.com",
         "https://invidious.perennialte.ch",
         "https://invidious.kavin.rocks",
         "https://invidious.io.lol",
@@ -13206,7 +13227,7 @@
     "stats": {
       "endpoint": "stats",
       "sample_path": "/api/v1/stats",
-      "checked_at": "2026-12-04T04:21:47.154Z",
+      "checked_at": "2026-12-04T04:37:00.972Z",
       "cache_ttl_seconds": 600,
       "total": 104,
       "working_count": 19,
@@ -13334,13 +13355,11 @@
         },
         {
           "instance": "https://inv.bp.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.eu.projectsegfau.lt",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "instance": "https://inv.sg.projectsegfau.lt",
