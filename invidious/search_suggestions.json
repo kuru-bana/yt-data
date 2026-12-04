@@ -1,16 +1,15 @@
 {
   "endpoint": "search/suggestions",
   "sample_path": "/api/v1/search/suggestions?q=test",
-  "checked_at": "2026-12-04T13:46:42.474Z",
+  "checked_at": "2026-12-04T14:01:42.972Z",
   "cache_ttl_seconds": 600,
   "total": 104,
-  "working_count": 4,
-  "failed_count": 100,
+  "working_count": 3,
+  "failed_count": 101,
   "working_instances": [
     "https://iv.catgirl.cloud",
     "https://invidious.ducks.party",
-    "https://invidious.ritoge.com",
-    "https://inv.kamuridesu.com"
+    "https://invidious.ritoge.com"
   ],
   "failed_instances": [
     {
@@ -103,11 +102,13 @@
     },
     {
       "instance": "https://inv8.nadeko.net",
-      "status": 403
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://inv9.nadeko.net",
-      "status": 403
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://inv.vern.cc",
@@ -162,13 +163,11 @@
     },
     {
       "instance": "https://inv.bp.projectsegfau.lt",
-      "status": null,
-      "error": "fetch failed"
+      "status": 200
     },
     {
       "instance": "https://inv.eu.projectsegfau.lt",
-      "status": null,
-      "error": "fetch failed"
+      "status": 200
     },
     {
       "instance": "https://inv.sg.projectsegfau.lt",
@@ -259,7 +258,7 @@
     },
     {
       "instance": "https://invidious.xyz",
-      "status": 200
+      "status": 429
     },
     {
       "instance": "https://invidious.weblibre.org",
@@ -465,6 +464,11 @@
       "status": 404
     },
     {
+      "instance": "https://inv.kamuridesu.com",
+      "status": null,
+      "error": "timeout"
+    },
+    {
       "instance": "https://invidious.projektegfau.lt",
       "status": null,
       "error": "fetch failed"
@@ -481,8 +485,6 @@
     "https://inv5.nadeko.net",
     "https://inv6.nadeko.net",
     "https://inv7.nadeko.net",
-    "https://inv8.nadeko.net",
-    "https://inv9.nadeko.net",
     "https://inv.riverside.rocks",
     "https://inv.zzls.xyz",
     "https://invidious.tiekoetter.com",
