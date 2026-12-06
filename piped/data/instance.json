@@ -1,34 +1,8 @@
 {
-  "checked_at": "2026-12-06T20:18:04.173Z",
+  "checked_at": "2026-12-06T21:33:04.570Z",
   "total_instances": 131,
   "total_endpoints": 12,
   "instances": [
-    {
-      "instance": "https://pipedapi.ducks.party",
-      "total_endpoints": 12,
-      "working_count": 11,
-      "failed_count": 1,
-      "availability": 92,
-      "working_endpoints": [
-        "streams",
-        "comments",
-        "search",
-        "suggestions",
-        "trending",
-        "channel",
-        "playlists",
-        "config",
-        "sponsors",
-        "c",
-        "user"
-      ],
-      "failed_endpoints": [
-        {
-          "endpoint": "dearrow",
-          "status": 400
-        }
-      ]
-    },
     {
       "instance": "https://api.piped.private.coffee",
       "total_endpoints": 12,
@@ -77,6 +51,47 @@
         {
           "endpoint": "streams",
           "status": 500
+        },
+        {
+          "endpoint": "dearrow",
+          "status": 400
+        }
+      ]
+    },
+    {
+      "instance": "https://pipedapi.ducks.party",
+      "total_endpoints": 12,
+      "working_count": 6,
+      "failed_count": 6,
+      "availability": 50,
+      "working_endpoints": [
+        "streams",
+        "comments",
+        "config",
+        "sponsors",
+        "c",
+        "user"
+      ],
+      "failed_endpoints": [
+        {
+          "endpoint": "search",
+          "status": 502
+        },
+        {
+          "endpoint": "suggestions",
+          "status": 502
+        },
+        {
+          "endpoint": "trending",
+          "status": 502
+        },
+        {
+          "endpoint": "channel",
+          "status": 502
+        },
+        {
+          "endpoint": "playlists",
+          "status": 502
         },
         {
           "endpoint": "dearrow",
@@ -318,8 +333,7 @@
         },
         {
           "endpoint": "playlists",
-          "status": null,
-          "error": "timeout"
+          "status": 502
         },
         {
           "endpoint": "config",
@@ -971,7 +985,8 @@
       "failed_endpoints": [
         {
           "endpoint": "streams",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "comments",
@@ -1465,7 +1480,8 @@
         },
         {
           "endpoint": "suggestions",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "trending",
@@ -4498,7 +4514,8 @@
         },
         {
           "endpoint": "suggestions",
-          "status": 200
+          "status": null,
+          "error": "fetch failed"
         },
         {
           "endpoint": "trending",
@@ -5125,51 +5142,51 @@
       "failed_endpoints": [
         {
           "endpoint": "streams",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "comments",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "search",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "suggestions",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "trending",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "channel",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "playlists",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "config",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "sponsors",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "c",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "user",
-          "status": 429
+          "status": 200
         },
         {
           "endpoint": "dearrow",
-          "status": 429
+          "status": 200
         }
       ]
     },
@@ -6851,8 +6868,7 @@
         },
         {
           "endpoint": "suggestions",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200
         },
         {
           "endpoint": "trending",
