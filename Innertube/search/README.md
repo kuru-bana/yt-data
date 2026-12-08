@@ -60,11 +60,11 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 
 ### `ANDROID`
 
-- 骨組み: このクライアントだけ 614 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 1715 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: `compactPlaylistRenderer` `compactRadioRenderer` `compactVideoRenderer`
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
-<details><summary>骨組み: このクライアントだけ (614)</summary>
+<details><summary>骨組み: このクライアントだけ (1715)</summary>
 
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.isSelected`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.location`
@@ -82,25 +82,25 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].compactVideoRenderer`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.properties.identifierProperties.identifier`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.properties.identifierProperties.uniqueLoggingIdentifier`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.disableShortsImageAdsTooltip`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableAdsUniversalEnvelopeLayoutA11yId`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableAiDisclosureForAdTextImageInnertube`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableCardifiedBasicImmersive`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableCohesiveSeleneSurveyWithOrganic`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableCompactSurveyA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedDescription`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedFeedAdExtension`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableDarkInstreamCompactSurveyInLightMode`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableEngagementHeaderFocusableA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurvey`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurveyA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurveyColorSampling`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFixAdAvatarMonogramFontSize`
-- … ほか 584 件 (全体は structure/ のJSONを参照)
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.disableShortsImageAdsTooltip`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableAiDisclosureForAdTextImageInnertube`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCardifiedBasicImmersive`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCompactSurveyA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedDescription`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableDarkInstreamCompactSurveyInLightMode`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableEngagementHeaderFocusableA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurvey`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurveyA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurveyColorSampling`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixAdAvatarMonogramFontSize`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixMiniAppAdCompanionBannerPopulator`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableMinWindowHeightGateOnReelsAdFlexCard`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enablePanelCarouselAdAvatarLockupRtlFix`
+- … ほか 1685 件 (全体は structure/ のJSONを参照)
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -132,17 +132,17 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
 
 ### `ANDROID_OLD`
 
-- 骨組み: このクライアントだけ 584 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 1614 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: `compactPlaylistRenderer` `compactRadioRenderer` `compactVideoRenderer`
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
-<details><summary>骨組み: このクライアントだけ (584)</summary>
+<details><summary>骨組み: このクライアントだけ (1614)</summary>
 
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.isSelected`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.location`
@@ -160,25 +160,25 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].compactVideoRenderer`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.properties.identifierProperties.identifier`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.properties.identifierProperties.uniqueLoggingIdentifier`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.disableShortsImageAdsTooltip`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableAiDisclosureForAdTextImageInnertube`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableCardifiedBasicImmersive`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableCompactSurveyA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedDescription`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableDarkInstreamCompactSurveyInLightMode`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableEngagementHeaderFocusableA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurvey`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurveyA11yFix`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFeedCompactSurveyColorSampling`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFixAdAvatarMonogramFontSize`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableFixMiniAppAdCompanionBannerPopulator`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableInstallButtonAfterScreenshotsInAppAdsEp`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.shortsShelfModel.context.adsContext.experimentFlags.enableMinWindowHeightGateOnReelsAdFlexCard`
-- … ほか 554 件 (全体は structure/ のJSONを参照)
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.disableShortsImageAdsTooltip`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableAiDisclosureForAdTextImageInnertube`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCardifiedBasicImmersive`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCarouselAdCardIndexA11yScrollFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCompactSurveyA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedDescription`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableDarkInstreamCompactSurveyInLightMode`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableEngagementHeaderFocusableA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedAdMetadataHeadlineA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurvey`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurveyA11yFix`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurveyColorSampling`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixAdAvatarMonogramFontSize`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixMiniAppAdCompanionBannerPopulator`
+- … ほか 1584 件 (全体は structure/ のJSONを参照)
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -210,13 +210,13 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
 
 ### `ANDROID_SDKLESS`
 
-- 骨組み: このクライアントだけ 51 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 51 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: `compactPlaylistRenderer` `compactRadioRenderer` `compactVideoRenderer`
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
@@ -256,7 +256,7 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -288,17 +288,17 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
 
 ### `IOS`
 
-- 骨組み: このクライアントだけ 1767 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 604 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: なし
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
-<details><summary>骨組み: このクライアントだけ (1767)</summary>
+<details><summary>骨組み: このクライアントだけ (604)</summary>
 
 - `contents.sectionListRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.isSelected`
 - `contents.sectionListRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.location`
@@ -330,11 +330,11 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.addToRemoteQueueEndpoint.videoId`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.browseEndpoint.browseId`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.browseEndpoint.canonicalBaseUrl`
-- … ほか 1737 件 (全体は structure/ のJSONを参照)
+- … ほか 574 件 (全体は structure/ のJSONを参照)
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -366,17 +366,17 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
 
 ### `GAPI_ANDROID`
 
-- 骨組み: このクライアントだけ 1606 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 1745 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: `compactPlaylistRenderer` `compactRadioRenderer` `compactVideoRenderer`
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
-<details><summary>骨組み: このクライアントだけ (1606)</summary>
+<details><summary>骨組み: このクライアントだけ (1745)</summary>
 
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.isSelected`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.location`
@@ -397,7 +397,6 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.disableShortsImageAdsTooltip`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableAiDisclosureForAdTextImageInnertube`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCardifiedBasicImmersive`
-- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCarouselZeroWidthFallback`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableCompactSurveyA11yFix`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableConditionalRenderingForDelayedDescription`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableDarkInstreamCompactSurveyInLightMode`
@@ -407,12 +406,13 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFeedCompactSurveyColorSampling`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixAdAvatarMonogramFontSize`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableFixMiniAppAdCompanionBannerPopulator`
+- `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableGridDownwardShiftHideDescriptionImageAds`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.cellDividerModel.context.adsContext.experimentFlags.enableMinWindowHeightGateOnReelsAdFlexCard`
-- … ほか 1576 件 (全体は structure/ のJSONを参照)
+- … ほか 1715 件 (全体は structure/ のJSONを参照)
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -444,17 +444,17 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
 
 ### `GAPI_IOS`
 
-- 骨組み: このクライアントだけ 1427 / 基準だけ 230 / 型が違う 0
+- 骨組み: このクライアントだけ 726 / 基準だけ 243 / 型が違う 0
 - このクライアントだけにある renderer: なし
 - 基準だけにある renderer: `lockupViewModel(LOCKUP_CONTENT_TYPE_PLAYLIST)` `shortsLockupViewModel` `videoRenderer`
 
-<details><summary>骨組み: このクライアントだけ (1427)</summary>
+<details><summary>骨組み: このクライアントだけ (726)</summary>
 
 - `contents.sectionListRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.isSelected`
 - `contents.sectionListRenderer.contents[].chipCloudRenderer.chips[].chipCloudChipRenderer.location`
@@ -486,11 +486,11 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.addToRemoteQueueEndpoint.videoId`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.browseEndpoint.browseId`
 - `contents.sectionListRenderer.contents[].itemSectionRenderer.contents[].elementRenderer.newElement.type.componentType.model.compactVideoModel.compactVideoData.menuOnTap.innertubeCommand.menuEndpoint.menu.menuRenderer.items[].menuConditionalServiceItemRenderer.serviceEndpoint.browseEndpoint.canonicalBaseUrl`
-- … ほか 1397 件 (全体は structure/ のJSONを参照)
+- … ほか 696 件 (全体は structure/ のJSONを参照)
 
 </details>
 
-<details><summary>骨組み: 基準だけ (230)</summary>
+<details><summary>骨組み: 基準だけ (243)</summary>
 
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.clickTrackingParams`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].continuationItemRenderer.continuationEndpoint.commandMetadata.webCommandMetadata.apiUrl`
@@ -522,6 +522,6 @@ Cloudflare Worker が定期的に、各クライアントで `/youtubei/v1/searc
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.style`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.title`
 - `contents.twoColumnSearchResultsRenderer.primaryContents.sectionListRenderer.contents[].itemSectionRenderer.contents[].gridShelfViewModel.showMoreButton.buttonViewModel.trackingParams`
-- … ほか 200 件 (全体は structure/ のJSONを参照)
+- … ほか 213 件 (全体は structure/ のJSONを参照)
 
 </details>
