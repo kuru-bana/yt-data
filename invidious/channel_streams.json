@@ -1,15 +1,14 @@
 {
   "endpoint": "channels/:id/streams",
   "sample_path": "/api/v1/channels/UCVhQ2NnY5Rskt6UjCUkJ_DA/streams",
-  "checked_at": "2026-12-08T05:48:01.161Z",
+  "checked_at": "2026-12-08T06:02:59.748Z",
   "cache_ttl_seconds": 600,
   "total": 104,
-  "working_count": 5,
-  "failed_count": 99,
+  "working_count": 4,
+  "failed_count": 100,
   "working_instances": [
     "https://iv.catgirl.cloud",
     "https://invidious.f5.si",
-    "https://invidious.ducks.party",
     "https://invidious.ritoge.com",
     "https://inv.kamuridesu.com"
   ],
@@ -21,7 +20,7 @@
     {
       "instance": "https://vid.puffyan.us",
       "status": null,
-      "error": "timeout"
+      "error": "fetch failed"
     },
     {
       "instance": "https://iv.melmac.space",
@@ -203,7 +202,8 @@
     },
     {
       "instance": "https://invidious.private.coffee",
-      "status": 502
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://invidious.perennialte.ch",
@@ -397,6 +397,11 @@
       "error": "fetch failed"
     },
     {
+      "instance": "https://invidious.ducks.party",
+      "status": null,
+      "error": "fetch failed"
+    },
+    {
       "instance": "https://invidious.nerdvpn.de",
       "status": null,
       "error": "fetch failed"
@@ -408,8 +413,7 @@
     },
     {
       "instance": "https://invidious.darkness.services",
-      "status": null,
-      "error": "timeout"
+      "status": 500
     },
     {
       "instance": "https://invidious.schenkel.eti.br",
