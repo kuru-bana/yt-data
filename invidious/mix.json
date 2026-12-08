@@ -1,15 +1,15 @@
 {
   "endpoint": "mixes/:rdid",
   "sample_path": "/api/v1/mixes/RDdQw4w9WgXcQ",
-  "checked_at": "2026-12-08T00:49:32.366Z",
+  "checked_at": "2026-12-08T01:04:34.866Z",
   "cache_ttl_seconds": 600,
   "total": 104,
   "working_count": 3,
   "failed_count": 101,
   "working_instances": [
-    "https://iv.catgirl.cloud",
     "https://invidious.f5.si",
-    "https://invidious.ducks.party"
+    "https://invidious.ducks.party",
+    "https://invidious.ritoge.com"
   ],
   "failed_instances": [
     {
@@ -62,6 +62,10 @@
     {
       "instance": "https://iv.ok0.org",
       "status": 404
+    },
+    {
+      "instance": "https://iv.catgirl.cloud",
+      "status": 500
     },
     {
       "instance": "https://iv.nowhere.moe",
@@ -232,7 +236,8 @@
     },
     {
       "instance": "https://invidious.slipfox.xyz",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://invidious.privacydev.net",
@@ -405,17 +410,11 @@
     },
     {
       "instance": "https://invidious.darkness.services",
-      "status": null,
-      "error": "timeout"
+      "status": 500
     },
     {
       "instance": "https://invidious.schenkel.eti.br",
       "status": 403
-    },
-    {
-      "instance": "https://invidious.ritoge.com",
-      "status": null,
-      "error": "fetch failed"
     },
     {
       "instance": "https://yt.omada.cafe",
