@@ -1,11 +1,11 @@
 {
   "endpoint": "stats",
   "sample_path": "/api/v1/stats",
-  "checked_at": "2026-12-09T09:37:00.447Z",
+  "checked_at": "2026-12-09T09:52:02.367Z",
   "cache_ttl_seconds": 600,
   "total": 104,
-  "working_count": 20,
-  "failed_count": 84,
+  "working_count": 18,
+  "failed_count": 86,
   "working_instances": [
     "https://yewtu.be",
     "https://iv.catgirl.cloud",
@@ -20,8 +20,6 @@
     "https://inv8.nadeko.net",
     "https://inv9.nadeko.net",
     "https://inv.zzls.xyz",
-    "https://invidious.tiekoetter.com",
-    "https://invidious.f5.si",
     "https://invidious.ducks.party",
     "https://invidious.darkness.services",
     "https://invidious.ritoge.com",
@@ -31,7 +29,8 @@
   "failed_instances": [
     {
       "instance": "https://vid.puffyan.us",
-      "status": 502
+      "status": null,
+      "error": "timeout"
     },
     {
       "instance": "https://iv.melmac.space",
@@ -157,15 +156,23 @@
     },
     {
       "instance": "https://invidious.projectsegfau.lt",
-      "status": 200
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://invidious.adminforge.de",
-      "status": 410
+      "status": null,
+      "error": "fetch failed"
+    },
+    {
+      "instance": "https://invidious.tiekoetter.com",
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://invidious.private.coffee",
-      "status": 502
+      "status": null,
+      "error": "fetch failed"
     },
     {
       "instance": "https://invidious.perennialte.ch",
@@ -331,6 +338,10 @@
       "error": "fetch failed"
     },
     {
+      "instance": "https://invidious.f5.si",
+      "status": 530
+    },
+    {
       "instance": "https://invidious.nikkosphere.com",
       "status": 451
     },
@@ -427,6 +438,7 @@
     "https://invidious.site",
     "https://invidious.domain.glass",
     "https://invidious.epicsite.xyz",
+    "https://invidious.f5.si",
     "https://invidious.schenkel.eti.br"
   ]
 }
