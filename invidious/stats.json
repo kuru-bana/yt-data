@@ -1,7 +1,7 @@
 {
   "endpoint": "stats",
   "sample_path": "/api/v1/stats",
-  "checked_at": "2027-01-02T12:07:02.063Z",
+  "checked_at": "2027-01-02T12:22:01.787Z",
   "cache_ttl_seconds": 600,
   "total": 104,
   "working_count": 9,
@@ -20,7 +20,8 @@
   "failed_instances": [
     {
       "instance": "https://vid.puffyan.us",
-      "status": 502
+      "status": null,
+      "error": "timeout"
     },
     {
       "instance": "https://iv.melmac.space",
@@ -258,8 +259,7 @@
     },
     {
       "instance": "https://invidious.xyz",
-      "status": null,
-      "error": "fetch failed"
+      "status": 429
     },
     {
       "instance": "https://invidious.weblibre.org",
